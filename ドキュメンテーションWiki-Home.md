@@ -24,7 +24,7 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
 - マークアップ言語（特に軽量マークアップ言語）
     - Markdown（特に各種方言）
     - reStructuredText
-    - [AsciiDoc Home Page](http://www.methods.co.nz/asciidoc/)
+    - [AsciiDoc](http://www.methods.co.nz/asciidoc/)
     - XMLおよびその派生フォーマット
     - 日本語向けマークアップ言語
         - 青空文庫・小説家になろう・カクヨムなど
