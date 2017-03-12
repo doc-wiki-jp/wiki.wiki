@@ -1,3 +1,44 @@
+## はじめに
+
+困ったらこれを読みましょう。
+
+- GitHub Wikiの公式ヘルプ: <https://help.github.com/categories/wiki/>
+
+## このWikiの記法
+
+### Markdown (GitHub Flavored Markdown)
+
+- 公式（英語）
+    - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+    - [GitHub Help](https://help.github.com/categories/writing-on-github/)
+    - GitHub Wiki独特の記法: [GitHub Help](https://help.github.com/categories/wiki/)
+- 非公式（日本語）
+    - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)
+
+### その他の記法
+
+下記が使えるらしいです。（使ってみた方はレポートあれば嬉しいです）
+
+* textile
+* rdoc (Ruby)
+* org
+* creole
+* mediawiki
+* rst
+* asciidoc
+* pod (Perl)
+
+## 編集を希望される方へ
+
+しばらく試験的に、編集権限を**誰でも自由**にしてみます。編集・ページ追加を歓迎します。
+
+- GitHubへのログインが必要です
+    - ログインしても編集できない場合は下記連絡先までご連絡ください
+- 編集画面下部の「Edit Message」には、必ず簡潔に「何を追加・編集したか」を書いてください
+    - 例: 「このWikiの記法」の○○を編集、「例」の○○を追加（あくまでも一例です）
+- 推奨: こまめにプレビューをしましょう（上部に「Preview」というタブがあります）
+- 不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります
+
 ## 画像の貼り方
 
 このWikiでは、自身を含むGitHubリポジトリ([doc-wiki-jp/wiki](https://github.com/doc-wiki-jp/wiki))に画像を置くことにします。
@@ -13,3 +54,10 @@
 
 参考: [GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。 - Qiita](http://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
 
+## トリビア
+
+- [gollum](https://github.com/gollum/gollum/wiki)というWikiエンジンで動いている
+    - 注意: GitHub Wikiはgollumの持つ機能の全てをサポートしているわけではない
+- [About GitHub Wikis](https://help.github.com/articles/about-github-wikis/)によると
+    - 内部のマークアップ処理系は[github/markup](https://github.com/github/markup)らしい
+    - さらに、その内部のMarkdown処理系は[vmg/redcarpet](https://github.com/vmg/redcarpet)らしい
