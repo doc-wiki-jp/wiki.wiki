@@ -2,13 +2,17 @@
 
 このWikiは、ドキュメンテーション（文書）に関するあらゆることを、自由にまとめる場所です。
 
+GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記法で装飾（マークアップ）をします。
+
 ## 編集を希望される方へ
 
 しばらく試験的に、編集権限を**誰でも自由**にしてみます。
 
-- GitHub Wikiの記法 (GitHub Flavored Markdown)
-    - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式）
-    - 注意: 一部記法が使えないようです（~~Strikethrough~~など）。
+- このWikiの記法
+    - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)（非公式・日本語）
+    - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式・英語）
+- 編集画面下部の「Edit Message」には、必ず簡潔に「何を追加・編集したか」を書いてください
+    - 例: 「このWikiの記法」編集、「例」追加
 - 不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります
 
 ## 例
@@ -18,13 +22,13 @@
 - マークアップ言語（特に軽量マークアップ言語）
     - Markdown（特に各種方言）
     - reStructuredText
-    - AsciiDocs
+    - [AsciiDoc Home Page](http://www.methods.co.nz/asciidoc/)
     - XMLおよびその派生フォーマット
     - 日本語向けマークアップ言語
         - 青空文庫・小説家になろう・カクヨムなど
 - ドキュメント処理ツール・処理系
-    - Pandoc
-    - Sphinx
+    - [Pandoc](http://pandoc.org/)
+    - [Sphinx](http://sphinx-users.jp/)
     - LaTeX（詳細は[TeX Wiki](https://texwiki.texjp.org/)に譲ります）
     - 各言語のライブラリ
 - エディタ・IDE・総合執筆環境
@@ -34,3 +38,10 @@
     - [prh](https://github.com/prh/prh)
 
 その他、適宜追加していきましょう。
+
+## 管理者
+
+すかいゆき / 藤原惟 (@sky-y)
+
+- [Twitter](https://twitter.com/sky_y)
+- [お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link)
