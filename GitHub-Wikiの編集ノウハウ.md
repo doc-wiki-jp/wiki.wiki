@@ -6,7 +6,8 @@
 2. cloneしたディレクトリの中にある`images`（エクスプローラー・Finderで開いてもOK）に画像を入れる
 3. `git push -u origin master` する
 4. リポジトリの[images](https://github.com/doc-wiki-jp/wiki/tree/master/images)から画像のファイル名を選ぶ
-5. 「Copy Path」をクリックして、URLを取得
+5. 「Download」をクリックして、URLを取得
+    - 普通の画像ファイルであれば、ダウンロードは始まらずブラウザにそのままURLが出ると思います
 6. WikiページにMarkdownの画像記法として貼る
     - 画像記法: `![代替テキスト](ここにURLを貼る)`
 
