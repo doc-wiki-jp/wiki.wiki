@@ -6,9 +6,11 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
 
 ## 編集を希望される方へ
 
-しばらく試験的に、編集権限を**誰でも自由**にしてみます。
+しばらく試験的に、編集権限を**誰でも自由**にしてみます。編集・ページ追加を歓迎します。
 
-- このWikiの記法
+- GitHubへのログインが必要です
+    - ログインしても編集できない場合は下記連絡先までご連絡ください
+- このWikiの記法 (GitHub Flavored Markdown)
     - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)（非公式・日本語）
     - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式・英語）
 - 編集画面下部の「Edit Message」には、必ず簡潔に「何を追加・編集したか」を書いてください
@@ -41,7 +43,8 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
 
 ## 管理者
 
-すかいゆき / 藤原惟 (@sky-y)
+すかいゆき / 藤原惟 ([@sky-y](https://github.com/sky-y))
 
 - [Twitter](https://twitter.com/sky_y)
+- GitHub: [Issues](https://github.com/doc-wiki-jp/wiki/issues)
 - [お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link)
