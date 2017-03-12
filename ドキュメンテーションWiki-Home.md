@@ -14,8 +14,15 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
     - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)（非公式・日本語）
     - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式・英語）
 - 編集画面下部の「Edit Message」には、必ず簡潔に「何を追加・編集したか」を書いてください
-    - 例: 「このWikiの記法」編集、「例」追加
+    - 例: 「このWikiの記法」の○○を編集、「例」の○○を追加（あくまでも一例です）
 - 不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります
+
+## 項目の追加・編集を希望される方へ（編集のやり方が分からない方向け）
+
+下記のいずれかで投稿いただければ、適宜追加します。
+
+- GitHubのアカウントをお持ちの方は [Issues](https://github.com/doc-wiki-jp/wiki/issues/new) にて
+- その他の場合は[お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link)にて
 
 ## 例
 
@@ -46,5 +53,8 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
 すかいゆき / 藤原惟 ([@sky-y](https://github.com/sky-y))
 
 - [Twitter](https://twitter.com/sky_y)
-- GitHub: [Issues](https://github.com/doc-wiki-jp/wiki/issues)
+
+### お問い合わせ先
+
+- GitHub: [Issues](https://github.com/doc-wiki-jp/wiki/issues/new)
 - [お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link)
