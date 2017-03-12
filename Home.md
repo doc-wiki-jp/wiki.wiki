@@ -13,8 +13,7 @@ GitHub Wikiの上で動いており、**GitHub Flavored Markdown**という記�
 - このWikiの記法 (GitHub Flavored Markdown)
     - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)（非公式・日本語）
     - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式・英語）
-    - GitHub Wiki独特の記法: [Home · gollum/gollum Wiki](https://github.com/gollum/gollum/wiki)
-        - 厳密には、GitHub Wiki（サービス名）はgollum（Wikiエンジン名）で動いています
+    - GitHub Wiki独特の記法: [GitHub Help](https://help.github.com/categories/wiki/)
 - 編集画面下部の「Edit Message」には、必ず簡潔に「何を追加・編集したか」を書いてください
     - 例: 「このWikiの記法」の○○を編集、「例」の○○を追加（あくまでも一例です）
 - 不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります
