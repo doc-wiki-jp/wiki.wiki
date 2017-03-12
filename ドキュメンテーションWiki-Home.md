@@ -4,14 +4,12 @@
 
 ## 編集を希望される方へ
 
-~~Issue #1 (https://github.com/doc-wiki-jp/wiki/issues/1) に応募リストを作っています。
-GitHubにログインした上で、コメントを書いて応募してください。
+しばらく試験的に、編集権限を**誰でも自由**にしてみます。
 
-（管理者による簡単なチェックの後、適宜編集者として登録いたします。）~~
-
-試験的に、編集権限を**誰でも自由**にしてみます。
-
-（不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります）
+- GitHub Wikiの記法 (GitHub Flavored Markdown)
+    - [Basic writing and formatting syntax - User Documentation](https://help.github.com/articles/basic-writing-and-formatting-syntax/)[GitHub Help](https://help.github.com/categories/writing-on-github/)（公式）
+    - 注意: 一部記法が使えないようです（~~Strikethrough~~など）。
+- 不適切な編集があれば、適宜差し戻しや権限のクローズ化を行う場合があります
 
 ## 例
 
