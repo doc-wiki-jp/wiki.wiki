@@ -37,7 +37,23 @@
 
 - [Pandocチュートリアル第1回](https://github.com/sky-y/haskell-skype-pandoc-1/blob/master/index_github.md)
     - Pandocの基本的な使い方
+    - （コマンドラインが使える）一般・初心者向け
 - [Pandocチュートリアル第2回](https://github.com/sky-y/haskell-skype-pandoc-2/blob/master/index_github.md)
-    - PandocのFilter機能とHaskellの入門について
+    - Pandocの応用(Filter機能)
+    - Haskell入門を兼ねて、Filterを実装する方法について
+
+## その他の情報
+
+- Filter (ルビの例): <http://pandoc.org/scripting.html#a-filter-for-ruby-text>
+- テンプレート
+    - LibreOffice Writer用 (nogajunさん): [nogajun/party51-himeji-text](https://github.com/nogajun/party51-himeji-text)
+- Pandoc Wiki
+    - [Pandoc Extras](https://github.com/jgm/pandoc/wiki/Pandoc-Extras)
+        - サードパーティのライブラリ・アプリ一覧
+    - [Pandoc Filters](https://github.com/jgm/pandoc/wiki/Pandoc-Filters)
+        - サードパーティのPandoc Filter
+- Pandocチュートリアル(オンライン勉強会「Haskell with Skype」にて)
+
+## 公式サイトトップページの図
 
 ![Pandoc Diagram](https://raw.githubusercontent.com/doc-wiki-jp/wiki/master/images/pandoc-diagram.jpg)
