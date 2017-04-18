@@ -1,5 +1,8 @@
 [Pandoc](http://pandoc.org/index.html)は文書フォーマットを変換するツールです。対応する書式が非常に多いことが特徴です。
 
+- 日本Pandocユーザ会Slack（登録フォーム）
+    - <https://jpang.slack.com/shared_invite/MTcxMjQ1NjA0NDcwLTE0OTI1MDA0MzctZTA4MzM2ZDhiNA>
+
 ## こんな用途に使える（はず）
 
 - 書類をWord形式で提出しなければならないけど、Word重いし面倒
