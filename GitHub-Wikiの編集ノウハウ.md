@@ -24,7 +24,7 @@
 
 1. <https://github.com/doc-wiki-jp/wiki> の右上にある「Fork」をクリック
 2. リポジトリ名が自分の名義になったことを確認し、下記のURLで`git clone`する
-    - https://github.com/(自分のアカウント名)/wiki.**git**
+    - `https://github.com/(自分のアカウント名)/wiki.git`
 3. cloneしたディレクトリの中にある`images`に画像を入れる
 4. `git push -u origin master` する（SourceTreeの場合は「プッシュ」）
 5. このリポジトリの[Pull Requests](https://github.com/doc-wiki-jp/wiki/pulls)ページで「New Pull Request」からPullReqを申請する
