@@ -67,5 +67,5 @@
   </section>
 ```  
 
-##css、js、imgにいて
+## css、js、imgにいて
 *ベースのソースはルート直下/assets/にて管理
