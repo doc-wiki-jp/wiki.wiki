@@ -42,7 +42,7 @@
 
 ### テーマファイル補足
 * 固定ページを新規作成する際は、page.php（固定ページベーステンプレート）を使用する。  
- <div class="l-wrapper"> タグ内の[](<div class="l-panNavi">)（パンくずの出力）  
+ <div class="l-wrapper"> タグ内の <div class="l-panNavi"> （パンくずの出力）  
 を除いたソースを全てエディタへ張り付ける想定。パンくずは動的生成されます。  
 
 * lib/custom-shortcode.phpにて記述している[pdflist]ショートコードについては、下記を出力  
