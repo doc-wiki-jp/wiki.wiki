@@ -46,8 +46,8 @@
 を除いたソースを全てエディタへ張り付ける想定。パンくずは動的生成されます。  
 
 * lib/custom-shortcode.phpにて記述している[pdflist]ショートコードについては、下記を出力  
-`
-  <section id="sec04">
+
+ `<section id="sec04">
     <div class="l-underCnt u-bg--gray">
       <div class="l-wrap">
         <div class="c-secTtl04">
@@ -64,7 +64,6 @@
         </div>
       </div>
     </div>
-  </section>
-`
+  </section>`
 ##css、js、imgにいて
 *ベースのソースはルート直下/assets/にて管理
