@@ -20,7 +20,7 @@
 │  └─tinymce-advanced　* エディタ拡張
 
 ## テーマファイル一覧
-├─mc-fluoro-web
+├─mc-fluoro-web  
 │  ├─archive-news.php　* ニュース一覧
 │  ├─footer.php * フッダー用テンプレート
 │  ├─front-page.php　* トップページ用テンプレート
