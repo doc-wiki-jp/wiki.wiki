@@ -63,6 +63,7 @@
         </div>
       </div>
     </div>
-  </section>```
+  </section>
+```  
 ##css、js、imgにいて
 *ベースのソースはルート直下/assets/にて管理
