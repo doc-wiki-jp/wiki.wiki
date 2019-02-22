@@ -1,19 +1,25 @@
 # wordpress_template
 
 ## wordpressコーディング規約
-* ベースは「twentynineteen」参照
-* インデントはタブ
-* 改行コードは「LF」
-* テーマ直下のファイルの冒頭には
-@package WordPress
-@subpackage テーマ名
-@Template Name: テンプレート名（固定ページ使用時のみ）
-@since
-@version
-を記述
+* ベースは「twentynineteen」参照  
+* インデントはタブ  
+* 改行コードは「LF」 
+* テーマ直下のファイルの冒頭には  
+```  
+<?php
+/**
+ * @package WordPress
+ * @subpackage mc-fluoro-web
+ * @Template Name: テンプレート名（固定ページ使用時のみ）  
+ * @since 1.0
+ * @version 1.0
+ */
+?>
+```  
+を記述  
 
 ## プラグイン一覧
-├─plugin
+├─plugin  
 │  ├─advanced-custom-fields-pro　* カスタムフィールド生成  
 │  ├─classic-editor * wp5系「Gutenberg」非表示  
 │  ├─custom-post-type-permalinks　* パーマリンク拡張  
@@ -67,5 +73,5 @@
   </section>
 ```  
 
-## css、js、imgにいて
+## css、js、imgについて
 *ベースのソースはルート直下/assets/にて管理
