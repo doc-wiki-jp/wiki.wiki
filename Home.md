@@ -1,55 +1,69 @@
-# ドキュメンテーションWiki
+# wordpress_template
 
-ドキュメンテーションWikiへようこそ！
+## wordpressコーディング規約
+* ベースは「twentynineteen」参照
+* インデントはタブ
+* 改行コードは「LF」
+* テーマ直下のファイルの冒頭には
+@package WordPress
+@subpackage テーマ名
+@Template Name: テンプレート名（固定ページ使用時のみ）
+@since
+@version
+を記述
 
-このWikiは、ドキュメンテーション（文書）に関するあらゆることを、自由にまとめる場所です。
+## プラグイン一覧
+├─plugin
+│  ├─advanced-custom-fields-pro　* カスタムフィールド生成
+│  ├─classic-editor * wp5系「Gutenberg」非表示
+│  ├─custom-post-type-permalinks　* パーマリンク拡張
+│  └─tinymce-advanced　* エディタ拡張
 
-GitHub Wikiの上で動いており、（このWikiでは原則として）**GitHub Flavored Markdown** という記法で装飾（マークアップ）をします。
+## テーマファイル一覧
+├─mc-fluoro-web
+│  ├─archive-news.php　* ニュース一覧
+│  ├─footer.php * フッダー用テンプレート
+│  ├─front-page.php　* トップページ用テンプレート
+│  ├─functions.php　* ※「lib」ディレクトリからインクルードする事。
+│  ├─header.php　* ヘッダー用テンプレート
+│  ├─index.php　* ※テーマ構成上置いてはいるが、トップページは「front-page.php」を使用
+│  ├─page-sds.php　* 固定ページ「SDS」用テンプレート
+│  ├─page.php　* 固定ページベーステンプレート
+│  ├─search.php　* ※検索結果用テンプレート
+│  ├─single-news.php　* ニュース詳細テンプレート
+│  ├─style.css　* ※テーマ定義用
+│  ├─lib * functions.php記述用
+│  │  ├─custom-news.php　* カスタム投稿「news」追加
+│  │  ├─custom-option.php　* 管理画面基本カスタマイズ系
+│  │  ├─custom-shortcode.php　* ショートコード構築
+│  ├─template-parts * 表示側インクルード用
+│  │  ├─post * ループ関連
+│  │  │  ├─loop-home-news.php * ニュース出力用
 
-## 編集を希望される方へ
+### テーマファイル補足
+* 固定ページを新規作成する際は、page.php（固定ページベーステンプレート）
+を使用する。<div class="l-wrapper">タグ内の<div class="l-panNavi">（パンくずの出力）
+を除いたソースを全てエディタへ張り付ける想定。パンくずは動的生成されます。
 
-しばらく試験的に、編集権限を**誰でも自由**にしてみます。編集・ページ追加を歓迎します。
+* lib/custom-shortcode.phpにて記述している[pdflist]ショートコードについては、下記を出力
+  <section id="sec04">
+    <div class="l-underCnt u-bg--gray">
+      <div class="l-wrap">
+        <div class="c-secTtl04">
+          <h3 class="c-secTtl04_ttl">関連資料ダウンロード<span>DOWNROAD</span></h3>
+        </div>
+        <div class="c-box c-box--bdr c-box--white">
+          <ul class="l-linkNavi">
+            <!-- 下記<li>動的出力開始 -->
+            <li class="c-arwLink c-arwLink--lbl c-arwLink--catalog"><a href="#">ダウンロードする</a></li>
+            <li class="c-arwLink c-arwLink--lbl c-arwLink--sds"><a href="#">ダウンロードする</a></li>
+            <li class="c-arwLink c-arwLink--lbl c-arwLink--physical"><a href="#">ダウンロードする</a></li>
+            <!-- 下記<li>動的出力終了 -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-詳細は [[GitHub Wikiの編集ノウハウ]] をご覧ください。
-
-## 項目の追加・編集を希望される方へ（編集のやり方が分からない方向け）
-
-下記のいずれかで投稿いただければ、適宜追加します。
-
-- GitHubのアカウントをお持ちの方は [Issues](https://github.com/doc-wiki-jp/wiki/issues/new) にて
-- その他の場合は [お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link) にて
-
-## 例
-
-適宜、テーマごとにページを作ってまとめていきましょう。
-
-- マークアップ言語（特に軽量マークアップ言語）
-    - Markdown（特に各種方言）
-    - reStructuredText
-    - [AsciiDoc](http://www.methods.co.nz/asciidoc/)
-    - XMLおよびその派生フォーマット
-    - 日本語向けマークアップ言語
-        - 青空文庫・小説家になろう・カクヨムなど
-- ドキュメント処理ツール・処理系
-    - [Pandoc](http://pandoc.org/)
-    - [Sphinx](http://sphinx-users.jp/)
-    - LaTeX（詳細は[TeX Wiki](https://texwiki.texjp.org/)に譲ります）
-    - 各言語のライブラリ
-- エディタ・IDE・総合執筆環境
-- 添削・執筆補助ツール
-    - [RedPen](http://redpen.cc/docs/latest/index_ja.html)
-    - [textlint](https://github.com/textlint/textlint)
-    - [prh](https://github.com/prh/prh)
-
-その他、適宜追加していきましょう。
-
-## 管理者
-
-すかいゆき / 藤原惟 ([@sky-y](https://github.com/sky-y))
-
-- [Twitter](https://twitter.com/sky_y)
-
-### お問い合わせ先
-
-- GitHub: [Issues](https://github.com/doc-wiki-jp/wiki/issues/new)
-- [お問い合わせメールフォーム](https://docs.google.com/forms/d/e/1FAIpQLSeItns6gP48GrqvTAzIyC0yfcztshSa-b14qJuHzOcXYooZ7Q/viewform?usp=sf_link)
+##css、js、imgにいて
+*ベースのソースはルート直下/assets/にて管理
