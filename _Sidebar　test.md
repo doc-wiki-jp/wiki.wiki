@@ -1,2 +1,2 @@
-test
-軽量マークアップ言語（Markdownなど）
+* [[test]]
+* [[軽量マークアップ言語（Markdownなど）]]
